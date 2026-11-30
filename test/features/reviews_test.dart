@@ -153,7 +153,7 @@ void main() {
       expect(BrandLogo.appName, 'ManoLocal');
       expect(
         BrandLogo.appSlogan,
-        'El oficio que necesitas, a la vuelta de tu calle.',
+        'El oficio que necesitas a la vuelta de la esquina.',
       );
     });
 
